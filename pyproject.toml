@@ -1,0 +1,28 @@
+[project]
+name = "bilibili-image-downloader"
+version = "0.1.0"
+description = "Windows desktop tool that OCRs an image, searches Bilibili, and downloads the first matching video."
+requires-python = ">=3.10"
+dependencies = [
+  "PySide6>=6.7",
+  "requests>=2.31",
+  "Pillow>=10.0",
+  "qrcode[pil]>=7.4",
+  "rapidocr-onnxruntime>=1.3",
+  "pywin32>=306; platform_system == 'Windows'",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.0",
+]
+packaging = [
+  "pyinstaller>=6.0",
+]
+
+[project.scripts]
+bilibili-image-downloader = "bilibili_image_downloader.main:main"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

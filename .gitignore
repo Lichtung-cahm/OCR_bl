@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local runtimes and virtual environments
+.venv/
+.runtime/
+.tools/
+venv/
+env/
+
+# Portable app local state
+data/
+bin/
+dist/
+build/
+*.spec
+
+# Downloaded media and temporary files
+*.part
+*.ytdl
+*.mp4
+*.m4a
+*.mp3
+*.webm
+*.mkv
+
+# Logs and generated recognition outputs
+*.log
+recognition_results_*.csv
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
